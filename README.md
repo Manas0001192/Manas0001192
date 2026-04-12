@@ -3,7 +3,7 @@
 
 ✨ Creating bugs since 2022
 
-📚 I'm currently learning Android Development, Firebase & Full-Stack Web
+📚 I'm currently learning Full-Stack Web and Marketing
 
 🎯 Goals: Build impactful real-world applications and grow as a software developer
 
